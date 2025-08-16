@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OpenSetu Beta Software Alert</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<!-- Favicon -->
+  <link rel="icon" type="image/png" href="Gujrati.png">
+
+  <style>
+    /* ========== NAVBAR + SIDEBAR STYLING ========== */
+    .top-menu {
+      display: flex;
+      justify-content: space-between; /* logo left, links right */
+      align-items: center;
+      background: #fff;
+      padding: 12px 40px;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.08); /* subtle shadow */
+    }
+    .top-menu .logo img {
+      height: 32px;
+      width: auto;
+      margin-right: 20px;
+    }
+    .menu-links {
+      display: flex;
+      align-items: center;
+    }
+    .menu-links a {
+      font-family: 'Inter', sans-serif;
+      color: #333;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+    .menu-links a:hover {
+      color: #007BFF;
+    }
+
+    /* Hamburger button */
+    .menu-toggle {
+      display: none;
+      font-size: 1.5em;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #333;
+    }
+
+    /* Side menu */
+    .side-menu {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      right: 0;
+      background-color: #f8f9fa;
+      overflow-x: hidden;
+      transition: 0.3s;
+      padding-top: 60px;
+      z-index: 2000;
+    }
+    .side-menu a {
+      display: block;
+      padding: 10px 20px;
+      color: #333;
+      text-decoration: none;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+    }
+    .side-menu a:hover {
+      color: #007BFF;
+    }
+    .side-menu .close-btn {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      font-size: 2em;
+      text-decoration: none;
+      color: #333;
+    }
+
+    /* Side menu logo */
+    .side-logo {
+      text-align: left;
+      padding: 10px 20px;
+    }
+    .side-logo img {
+      height: 28px;
+      width: auto;
+    }
+
+    /* Responsive rules */
+    @media (max-width: 768px) {
+      .menu-links a {
+        display: none;
+      }
+      .menu-toggle {
+        display: block;
+        margin-left: auto;
+      }
+    }
+  </style>
+</head>
+<body class="page">
+
+  <!-- ========== TOP MENU ========== -->
+  <nav class="top-menu">
+    <!-- Logo (left corner) -->
+    <a href="index.html" class="logo">
+      <img src="Gujrati.png" alt="OpenSetu Logo">
+    </a>
+
+    <!-- Links (right side) -->
+    <div class="menu-links">
+      <a href="index.html">હોમ</a>
+    <a href="about.html">અમારા વિષે</a>
+    <a href="beta.html">કાનૂની</a>
+    <a href="documentation.html">દસ્તાવેજીકરણ</a>
+    <a href="domain.html">ડોમેન યાદી</a>
+    </div>
+
+    <button class="menu-toggle" onclick="openMenu()"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- ========== SIDE MENU ========== -->
+  <div id="sideMenu" class="side-menu">
+    <a href="javascript:void(0)" class="close-btn" onclick="closeMenu()">&times;</a>
+
+    <!-- Logo inside side bar header -->
+    <div class="side-logo">
+      <img src="Gujrati.png" alt="Logo">
+    </div>
+
+    <a href="index.html">હોમ</a>
+    <a href="about.html">અમારા વિષે</a>
+    <a href="beta.html">કાનૂની</a>
+    <a href="documentation.html">દસ્તાવેજીકરણ</a>
+    <a href="domain.html">ડોમેન યાદી</a>
+  </div>
+
+
+
+
+  <script>
+function openMenu() {
+  document.getElementById("sideMenu").style.width = "250px"; // Adjust width as needed
+}
+
+function closeMenu() {
+  document.getElementById("sideMenu").style.width = "0";
+}
+</script>
+
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+    }
+
+    .about-wrapper {
+      background-color: #F7F9FB;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .white-tilted-layer {
+      position: absolute;
+      top: 60px;
+      width: 100%;
+      height: 1600px;
+      background: white;
+      transform: skewY(-5deg);
+      z-index: 0;
+    }
+
+    .blue-shapes {
+      position: absolute;
+      top: -45px;
+      right: 0;
+      z-index: 1;
+      transform: skewY(-5deg);
+    }
+
+    .blue1, .blue2 {
+      height: 25px;
+      transform: skewX(-30deg);
+      position: absolute;
+    }
+
+    .blue1 {
+      background-color: #80E9FF;
+      top: 50px;
+      right: 10px;
+      z-index: 1;
+      width: 420px;
+    }
+
+    .blue2 {
+      background-color: #185ADB;
+      top: 70px;
+      right: 220px;
+      z-index: 2;
+      width: 120px;
+    }
+
+    .section {
+      position: relative;
+      max-width: 900px;
+      padding: 120px 24px 80px;
+      margin: auto;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: #032E83;
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      color: #032E83;
+      margin-top: 40px;
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #425466;
+      margin-bottom: 16px;
+    }
+
+    a {
+      color: #185ADB;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="about-wrapper">
+    <div class="white-tilted-layer"></div>
+    <div class="blue-shapes">
+      <div class="blue1"></div>
+      <div class="blue2"></div>
+    </div>
+
+    <section class="section">
+      <h1>બીટા સોફ્ટવેર એલર્ટ</h1>
+
+      <p>
+        ઓપનસેતુ હાલમાં બીટા અવસ્થામાં છે અને એક પ્રાયોગિક પહેલ છે. જ્યારે અમે એક સુગમ અનુભવ માટે પ્રયાસ કરીએ છીએ, કૃપા કરીને સાવધાનીપૂર્વક આગળ વધો કારણ કે બગ્સ અને અણઅપેક્ષિત સમસ્યાઓ બની શકે છે.
+      </p>
+
+      <h2>નગણનીય વ્યવહારો માટે જૂની ઇન્ટરનેટનો ઉપયોગ કરો</h2>
+      <p>
+        કોઈપણ નાણાકીય વ્યવહારો, સંવેદનશીલ વ્યક્તિગત માહિતી, અથવા મિશન-મહત્વપૂર્ણ સેવાઓ સાથે જોડાયેલા પરિચારો માટે, અમે હાલ માટે જૂની ઇન્ટરનેટ ઉપયોગ કરવાની શક્તિશાળી ભલામણ કરીએ છીએ.
+      </p>
+
+      <h2>ભાષા સપોર્ટ વિકસિત થઈ રહ્યો છે</h2>
+      <p>
+        અમે વિવિધ ભારતીય ભાષાઓમાં ડોમેન નામો માટે જાહેર ઉપલબ્ધ સાધનો અને શ્રેષ્ઠ પ્રયાસ ટ્રાન્સલિટરેશનનો ઉપયોગ કર્યો છે. જો તમે કોઈ ટાઇપો અથવા સુધારા જોવા મળે, તો કૃપા કરીને અમને લખો, અમે તેને વધુ સારી બનાવવા માટે તમારો સહયોગ સ્વીકારીએ છીએ.
+      </p>
+
+      <h2>ડોમેન નામની લંબાઈ</h2>
+      <p>
+        અમે અંગ્રેજી એસ્રોનિમ્સને પ્રદેશીય લિપિમાં ટ્રાન્સલિટરેટ કર્યું છે. તેમ છતાં, આ પ્રદેશીય ડોમેન નામને ખૂબ લાંબુ બનાવે છે, જે સંક્ષેપનો ઉપયોગ કરવાનો હેતુ હજી ટૂટે છે. સ્થાનિક ડોમેન કેવી રીતે વાંચાય અને શું સાંભળાય તે કેવી રીતે હોવું જોઈએ? <br> શું આપણે “irctc.co.in” ને आईआरसीटीसी.को.भ લખવું જોઈએ અથવા ફક્ત रेलટિકટ.ભ? આ આંતરિક ચર્ચા છે, અને તમે <a href="https://x.com/opensetu" target="_blank">X (@opensetu)</a> પર અમારી સાથે જોડાઈ શકો છો.
+      </p>
+
+      <h2>ખુલ્લું અને ફોર્ક કરી શકાય તેવું</h2>
+      <p>
+        ઓપનસેતુ સંપૂર્ણપણે ઓપન-સોર્સ છે. કોઈ પણ વ્યક્તિ પોતાના DNS-over-HTTPS (DOH) સર્વર ચલાવી શકે છે અથવા ઇકોસિસ્ટમમાં યોગદાન આપી શકે છે. વધુ વિગતો માટે અમારી <a href="documentation.html">દસ્તાવેજીકરણ</a> જુઓ.
+      </p>
+
+      <h2>કોઈ ટ્રેકિંગ નથી. કોઈ દેખરેખ નથી. કોઈ મોનેટાઇઝેશન નથી.</h2>
+      <p>
+        અમે કોઈ વપરાશકર્તા ડેટા લોગ, ટ્રેક, સ્ટોર, વેચાણ અથવા મોનેટાઇઝ કરતા નથી. ભવિષ્યમાં નિયમનકર્તાઓની આવશ્યકતા હોય તો, અમે પારદર્શક રીતે અનુરૂપ ફેરફાર કરી અને વપરાશકર્તાઓ સાથે પૂર્વ اطلاع કરશું.
+      </p>
+
+      <h2>સેવા સૂચવો</h2>
+      <p>
+        જો તમે બ્રાન્ડ, સરકારી વિભાગ, અથવા પ્લેટફોર્મ માલિક છો અને તમારા સાઇટને દેશ કા ઇન્ટરનેટ પર જોવા ઈચ્છો છો, તો કૃપા કરીને આ <a href="https://docs.google.com/forms/d/e/1FAIpQLSfInWB5rCR5sAskGaMuSQJynYYUP-pf2RP2_o4a0kN6MxoeBQ/viewform?usp=sharing&ouid=115853053181614180309" class="highlight" target="_blank">ફોર્મ</a> ભરો.
+      </p>
+
+      <h2>ટેકડાઉન વિનંતીઓ</h2>
+      <p>
+        અમે દિલથી આશા રાખીએ છીએ કે સ્થાનિક રીડાયરેક્ટ્સથી વધારાનો ટ્રાફિક તમારે પસંદ આવે. પરંતુ જો તમે ચોક્કસ લિંક દૂર કરાવવા માંગતા હો, તો કૃપા કરીને અમને <a href="mailto:legal@opensetu.in">legal@opensetu.in</a> પર ઈમેલ કરો અને અમે તરત કાર્યવાહી કરીશું.
+      </p>
+
+      <h2>અનુપાલન અને આદર</h2>
+      <p>
+        અમે બૌદ્ધિક સંપત્તિ હકો, બ્રાન્ડ ઓળખ અને ભારત સરકારના લાગુ નિયમોનો ખૂબ માન રાખીએ છીએ. કોઈ પણ oversight અનિચ્છનીય છે, અને અમે તેને ઝડપી સુધારવા તૈયાર છીએ.
+      </p>
+
+      <h2>નાના ટીમ દ્વારા બનાવાયું</h2>
+      <p>
+        ઓપનસેતુ એક નાની, ઉત્સાહી ચાર સભ્યોની ટીમ દ્વારા બનાવાયું છે, જે કોડ, સમુદાય અને ઊંઘ બધું સંભાળી રહ્યા છે. અમે બૂટસ્ટ્રેપ છે, સંકુચિત અને વ્યસ્ત છીએ, પરંતુ અમે ખૂબ કાળજી રાખીએ છીએ. જો તમે કોઈ સમસ્યા જુઓ, તો કૃપા કરીને દયાળુ રહો, અમે તેને શક્ય તેટલી ઝડપથી સુધારવા પ્રયત્ન કરીશું.
+      </p>
+
+</section>
+
+  </section>
+
+</body>
+</html>

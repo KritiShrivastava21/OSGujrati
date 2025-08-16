@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OpenSetu Documentation</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+<!-- Favicon -->
+  <link rel="icon" type="image/png" href="Gujrati.png">
+
+  <style>
+    /* ========== NAVBAR + SIDEBAR STYLING ========== */
+    .top-menu {
+      display: flex;
+      justify-content: space-between; /* logo left, links right */
+      align-items: center;
+      background: #fff;
+      padding: 12px 40px;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.08); /* subtle shadow */
+    }
+    .top-menu .logo img {
+      height: 32px;
+      width: auto;
+      margin-right: 20px;
+    }
+    .menu-links {
+      display: flex;
+      align-items: center;
+    }
+    .menu-links a {
+      font-family: 'Inter', sans-serif;
+      color: #333;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+    .menu-links a:hover {
+      color: #007BFF;
+    }
+
+    /* Hamburger button */
+    .menu-toggle {
+      display: none;
+      font-size: 1.5em;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #333;
+    }
+
+    /* Side menu */
+    .side-menu {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      right: 0;
+      background-color: #f8f9fa;
+      overflow-x: hidden;
+      transition: 0.3s;
+      padding-top: 60px;
+      z-index: 2000;
+    }
+    .side-menu a {
+      display: block;
+      padding: 10px 20px;
+      color: #333;
+      text-decoration: none;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+    }
+    .side-menu a:hover {
+      color: #007BFF;
+    }
+    .side-menu .close-btn {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      font-size: 2em;
+      text-decoration: none;
+      color: #333;
+    }
+
+    /* Side menu logo */
+    .side-logo {
+      text-align: left;
+      padding: 10px 20px;
+    }
+    .side-logo img {
+      height: 28px;
+      width: auto;
+    }
+
+    /* Responsive rules */
+    @media (max-width: 768px) {
+      .menu-links a {
+        display: none;
+      }
+      .menu-toggle {
+        display: block;
+        margin-left: auto;
+      }
+    }
+  </style>
+</head>
+<body class="page">
+
+  <!-- ========== TOP MENU ========== -->
+  <nav class="top-menu">
+    <!-- Logo (left corner) -->
+    <a href="index.html" class="logo">
+      <img src="Gujrati.png" alt="OpenSetu Logo">
+    </a>
+
+    <!-- Links (right side) -->
+    <div class="menu-links">
+      <a href="index.html">હોમ</a>
+    <a href="about.html">અમારા વિષે</a>
+    <a href="beta.html">કાનૂની</a>
+    <a href="documentation.html">દસ્તાવેજીકરણ</a>
+    <a href="domain.html">ડોમેન યાદી</a>
+    </div>
+
+    <button class="menu-toggle" onclick="openMenu()"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- ========== SIDE MENU ========== -->
+  <div id="sideMenu" class="side-menu">
+    <a href="javascript:void(0)" class="close-btn" onclick="closeMenu()">&times;</a>
+
+    <!-- Logo inside side bar header -->
+    <div class="side-logo">
+      <img src="Gujrati.png" alt="Logo">
+    </div>
+
+    <a href="index.html">હોમ</a>
+    <a href="about.html">અમારા વિષે</a>
+    <a href="beta.html">કાનૂની</a>
+    <a href="documentation.html">દસ્તાવેજીકરણ</a>
+    <a href="domain.html">ડોમેન યાદી</a>
+  </div>
+
+
+
+  <script>
+function openMenu() {
+  document.getElementById("sideMenu").style.width = "250px"; // Adjust width as needed
+}
+
+function closeMenu() {
+  document.getElementById("sideMenu").style.width = "0";
+}
+</script>
+
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+    }
+
+    .about-wrapper {
+      background-color: #F7F9FB;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .white-tilted-layer {
+      position: absolute;
+      top: 60px;
+      width: 100%;
+      height: 1300px;
+      background: white;
+      transform: skewY(-5deg);
+      z-index: 0;
+    }
+
+    .blue-shapes {
+      position: absolute;
+      top: -45px;
+      right: 0;
+      z-index: 1;
+      transform: skewY(-5deg);
+    }
+
+    .blue1, .blue2 {
+      height: 25px;
+      transform: skewX(-30deg);
+      position: absolute;
+    }
+
+    .blue1 {
+      background-color: #80E9FF;
+      top: 50px;
+      right: 10px;
+      z-index: 1;
+      width: 420px;
+    }
+
+    .blue2 {
+      background-color: #185ADB;
+      top: 70px;
+      right: 220px;
+      z-index: 2;
+      width: 120px;
+    }
+
+    .section {
+      position: relative;
+      max-width: 900px;
+      padding: 120px 24px 80px;
+      margin: auto;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: #032E83;
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      color: #032E83;
+      margin-top: 40px;
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #425466;
+      margin-bottom: 16px;
+    }
+
+    a {
+      color: #185ADB;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 24px;
+    }
+
+    li {
+      margin-bottom: 12px;
+      font-size: 0.95rem;
+      color: #425466;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="about-wrapper">
+    <div class="white-tilted-layer"></div>
+    <div class="blue-shapes">
+      <div class="blue1"></div>
+      <div class="blue2"></div>
+    </div>
+
+    <section class="section">
+      <h1>દસ્તાવેજીકરણ</h1>
+
+      <h2>ઓપનસેતુ: કેવી રીતે કાર્ય કરે છે</h2>
+      <p>
+        ઓપનસેતુ <strong>DNS over HTTPS (DOH)</strong> દ્વારા ચાલે છે, એક નેટવર્ક પ્રોટોકોલ જે ડોમેન નામોને HTTPS પર સુરક્ષિત રીતે રિઝોલ્વ કરે છે. DOH ગોપનીયતા અને સુરક્ષાને વધારશે કારણ કે મધ્યવર્તીઓને DNS ક્વેરીઝ પર ચોરવવા અથવા ફેરફાર કરવા આપતું નથી.
+      </p>
+
+      <h2>ભારત કા ઇન્ટરનેટ</h2>
+      <p>
+        ભારત કા ઇન્ટરનેટ <strong>Handshake</strong> પર બનાવાયું છે, એક ઓપન-સોર્સ, વિકેન્દ્રિત નેમિંગ પ્રોટોકોલ જે ઇન્ટરનેટ માટે વિકલ્પ રુટ ઝોન તરીકે સેવા આપે છે. તે સેન્સરશિપ-પ્રતિરોધી, ફેરફાર-પ્રૂફ ડોમેન રિઝોલ્યુશન સક્ષમ કરે છે. અમારી ઇન્ટરનેટનો રીડ મોડી.
+      </p>
+      <p>
+        નજીકના ભવિષ્યમાં, અમે <strong>ENS (Ethereum Name Service)</strong> અને <strong>IPFS (InterPlanetary File System)</strong> જેવા પ્રોટોકોલ્સને સપોર્ટ કરવાનો આયોજન પણ કરીએ છીએ, જેથી વધુ ખુલ્લા અને ઇન્ટરઓપેરેબલ વેબને સક્ષમ બનાવી શકાય.
+      </p>
+
+      <h2>તમારો પોતાનો DOH બનાવો</h2>
+      <p>
+        કોઈપણ વ્યક્તિ DOH રિઝોલ્વર બનાવીને ભારતીય ઇન્ટરનેટ ઍક્સેસ અને વિસ્તૃત કરી શકે છે, હોતું તો તે શાળા, યુનિવર્સિટી, સ્ટાર્ટઅપ, નોન-પ્રોફિટ, કે સરકારી એજન્સી હોય.
+        <strong>ઓપનસેતુ</strong> માત્ર એક ઉદાહરણ છે; <em>તમે તમારો પોતાનો ચલાવી શકો છો.</em>
+      </p>
+
+      <h2>સ્ટેક શોધો</h2>
+<p>
+  <strong style="font-size: 2.5rem;">GitHub લિંક્સ ટૂંક સમયમાં આવશે...</strong> 
+</p>
+
+</section>
+
+  </section>
+
+</body>
+</html>

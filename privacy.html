@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OpenSetu Privacy Policy</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+<!-- Favicon -->
+  <link rel="icon" type="image/png" href="Gujrati.png">
+
+  <style>
+    /* ========== NAVBAR + SIDEBAR STYLING ========== */
+    .top-menu {
+      display: flex;
+      justify-content: space-between; /* logo left, links right */
+      align-items: center;
+      background: #fff;
+      padding: 12px 40px;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.08); /* subtle shadow */
+    }
+    .top-menu .logo img {
+      height: 32px;
+      width: auto;
+      margin-right: 20px;
+    }
+    .menu-links {
+      display: flex;
+      align-items: center;
+    }
+    .menu-links a {
+      font-family: 'Inter', sans-serif;
+      color: #333;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+    .menu-links a:hover {
+      color: #007BFF;
+    }
+
+    /* Hamburger button */
+    .menu-toggle {
+      display: none;
+      font-size: 1.5em;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #333;
+    }
+
+    /* Side menu */
+    .side-menu {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      right: 0;
+      background-color: #f8f9fa;
+      overflow-x: hidden;
+      transition: 0.3s;
+      padding-top: 60px;
+      z-index: 2000;
+    }
+    .side-menu a {
+      display: block;
+      padding: 10px 20px;
+      color: #333;
+      text-decoration: none;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+    }
+    .side-menu a:hover {
+      color: #007BFF;
+    }
+    .side-menu .close-btn {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      font-size: 2em;
+      text-decoration: none;
+      color: #333;
+    }
+
+    /* Side menu logo */
+    .side-logo {
+      text-align: left;
+      padding: 10px 20px;
+    }
+    .side-logo img {
+      height: 28px;
+      width: auto;
+    }
+
+    /* Responsive rules */
+    @media (max-width: 768px) {
+      .menu-links a {
+        display: none;
+      }
+      .menu-toggle {
+        display: block;
+        margin-left: auto;
+      }
+    }
+  </style>
+</head>
+<body class="page">
+
+  <!-- ========== TOP MENU ========== -->
+  <nav class="top-menu">
+    <!-- Logo (left corner) -->
+    <a href="index.html" class="logo">
+      <img src="Gujrati.png" alt="OpenSetu Logo">
+    </a>
+
+    <!-- Links (right side) -->
+    <div class="menu-links">
+      <a href="index.html">હોમ</a>
+    <a href="about.html">અમારા વિષે</a>
+    <a href="beta.html">કાનૂની</a>
+    <a href="documentation.html">દસ્તાવેજીકરણ</a>
+    <a href="domain.html">ડોમેન યાદી</a>
+    </div>
+
+    <button class="menu-toggle" onclick="openMenu()"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- ========== SIDE MENU ========== -->
+  <div id="sideMenu" class="side-menu">
+    <a href="javascript:void(0)" class="close-btn" onclick="closeMenu()">&times;</a>
+
+    <!-- Logo inside side bar header -->
+    <div class="side-logo">
+      <img src="Gujrati.png" alt="Logo">
+    </div>
+
+    <a href="index.html">હોમ</a>
+    <a href="about.html">અમારા વિષે</a>
+    <a href="beta.html">કાનૂની</a>
+    <a href="documentation.html">દસ્તાવેજીકરણ</a>
+    <a href="domain.html">ડોમેન યાદી</a>
+  </div>
+
+
+  <script>
+function openMenu() {
+  document.getElementById("sideMenu").style.width = "250px"; // Adjust width as needed
+}
+
+function closeMenu() {
+  document.getElementById("sideMenu").style.width = "0";
+}
+</script>
+
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+    }
+
+    .about-wrapper {
+      background-color: #F7F9FB;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .white-tilted-layer {
+      position: absolute;
+      top: 60px;
+      width: 100%;
+      height: 1250px;
+      background: white;
+      transform: skewY(-5deg);
+      z-index: 0;
+    }
+
+    .blue-shapes {
+      position: absolute;
+      top: -45px;
+      right: 0;
+      z-index: 1;
+      transform: skewY(-5deg);
+    }
+
+    .blue1, .blue2 {
+      height: 25px;
+      transform: skewX(-30deg);
+      position: absolute;
+    }
+
+    .blue1 {
+      background-color: #80E9FF;
+      top: 50px;
+      right: 10px;
+      z-index: 1;
+      width: 420px;
+    }
+
+    .blue2 {
+      background-color: #185ADB;
+      top: 70px;
+      right: 220px;
+      z-index: 2;
+      width: 120px;
+    }
+
+    .section {
+      position: relative;
+      max-width: 900px;
+      padding: 120px 24px 80px;
+      margin: auto;
+      z-index: 2;
+    }
+
+    h1.about-heading {
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: #032E83;
+      margin-top: 0;
+      margin-bottom: 40px;
+    }
+
+    .top-text {
+      text-align: left;
+    }
+
+    .top-text p.highlight {
+      color: #58595a;
+      font-weight: 600;
+      font-size: .9rem;
+      margin-bottom: 30px;
+    }
+
+    .top-text h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #032E83;
+      line-height: 1.2;
+      margin-bottom: 17px;
+      margin-top: 40px;
+    }
+
+    .top-text p {
+      color: #425466;
+      font-size: .95rem;
+      font-weight: 400;
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        padding: 100px 20px 60px;
+      }
+
+      h1.about-heading {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+      }
+
+      .top-text h2 {
+        font-size: 1.3rem;
+        margin-top: 32px;
+      }
+
+      .top-text p {
+        font-size: .9rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .blue1 {
+        width: 250px;
+        right: 0;
+      }
+
+      .blue2 {
+        width: 80px;
+        right: 150px;
+      }
+
+      .section {
+        padding: 80px 16px 50px;
+      }
+
+      h1.about-heading {
+        font-size: 1.5rem;
+      }
+
+      .top-text h2 {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="about-wrapper">
+    <div class="white-tilted-layer"></div>
+    <div class="blue-shapes">
+      <div class="blue1"></div>
+      <div class="blue2"></div>
+    </div>
+
+    <section class="section">
+      <h1 class="about-heading">ગોપનીયતા નીતિ</h1>
+
+      <div class="top-text">
+
+        <h2>અમે શું એકત્રિત કરીએ છીએ</h2>
+        <p>કંઈ નહીં. <br>અમે તમારા કોઈપણ DNS ક્વેરીઝ, IP સરનામાંઓ, અથવા ઉપયોગ પેટર્નને લોગ, સ્ટોર, કે મોનીટર કરતું નથી. ઓપનસેતુ Stateless રિઝોલ્વર તરીકે કાર્ય કરે છે. અમે તમારી વિનંતીને પ્રક્રિયા કરીએ છીએ અને તરત તેને ભૂલી જઈએ છીએ.</p>
+
+        <h2>મોનેટાઇઝેશન</h2>
+        <p>અમે આ સેવા મોનેટાઇઝ નથી કરતો.<br>કોઈ જાહેરાત નથી.<br>કોઈ ડેટા વેચાણ નથી.<br>કોઈ છુપાયેલા ટ્રેકર્સ નથી.<br>ઓપનસેતુ મફત છે, અને હંમેશાં મફત રહેશે.</p>
+
+        <h2>બધા માટે ખુલ્લું</h2>
+        <p>ઓપનસેતુ એક ખુલ્લું પ્રોટોકોલ છે. કોઈ પણ વ્યક્તિ પોતાનું વર્ઝન બનાવી અને ચલાવી શકે છે. અમે વિકાસકર્તાઓ, સમુદાયો અને સરકારોને તેમના પોતાના રિઝોલ્વર્સ સેટઅપ કરવા પ્રોત્સાહિત કરીએ છીએ જેથી સ્થાનિક જરૂરિયાતો પૂરી થાય.</p>
+
+        <h2>કોઈ વપરાશકર્તા ખાતા નથી</h2>
+        <p>અમારી પાસે વપરાશકર્તા લોગિન્સ અથવા પ્રોફાઇલ્સ નથી.<br>સાઇનઅપ અથવા વ્યક્તિગત માહિતીની જરૂર નથી.<br>કોઈ ઓળખાણ કરવાના કોઈ તત્વ નથી, અને તે જાણીતો છે.</p>
+
+        <h2>આર્કિટેક્ચર દ્વારા અણનામ</h2>
+        <p>ઓપનસેતુ ડિજિટલ સજ્ઞા અને સ્થાનિક ભાષા ઍક્સેસને ધ્યાનમાં રાખીને ડિઝાઇન કરાયું હતું. અમે દેખરેખ આધારિત કેન્દ્રિય ઇન્ટરનેટ મોડેલને સ્વીકારતા નથી. અમારું એકમાત્ર કાર્ય ડોમેન નામોને અનુવાદિત કરવાનું છે. કેવું કે તમે કોણ છો તે જોવું અથવા વિશ્લેષણ કરવું નહીં.</p>
+
+        <h2>કાયદાકીય અનુરૂપતા</h2>
+        <p>એક રિઝોલ્વર તરીકે, અમે ફક્ત ડોમેન નામ વિનંતીઓને રીડાયરેક્ટ કરીએ છીએ. અમે કન્ટેન્ટ હોસ્ટ કે સર્વ નથી કરતા, અને અન્ય લોકો તેમના ડોમેન હેઠળ પ્રકાશિત કન્ટેન્ટને નિયંત્રિત નથી કરતા. અમે વપરાશકર્તા સ્વાતંત્ર્ય અને ગોપનીયતા સુરક્ષિત રાખતા તમામ લાગુ પડતા કાયદાઓનું પાલન કરીએ છીએ.</p>
+
+        </div>
+</section>
+
+  </section>
+
+</body>
+</html>
